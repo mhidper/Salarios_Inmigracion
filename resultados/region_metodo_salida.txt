@@ -1,0 +1,40 @@
+Mezcla de métodos por región (una estimación por estudio):
+region               EE. UU.  Europa
+metodo                              
+MCO                     0.51    0.56
+Otro                    0.06    0.00
+VI otro instrumento     0.23    0.32
+VI shift-share          0.20    0.12 
+
+region                   EE. UU.  Europa
+enfoque                                 
+Celdas de cualificación     0.17    0.32
+Espacial (efecto total)     0.06    0.08
+Mixto                       0.20    0.08
+Otro                        0.57    0.52 
+
+region           EE. UU.  Europa
+e_period                        
+1973-2007           0.97    0.88
+antes de 1973       0.03    0.04
+después de 2007     0.00    0.08 
+
+region          EE. UU.  Europa
+cualif_nativos                 
+Alta               0.11    0.08
+Baja               0.14    0.08
+Media              0.11    0.00
+Todos              0.63    0.84 
+
+region               EE. UU.  Europa
+experimento                         
+Experimento natural     0.14    0.24
+Resto                   0.86    0.76 
+
+Media del periodo muestral: region
+EE. UU.    1989.0
+Europa     1998.0
+Name: e_mid_year, dtype: float64
+['eu'] → coef Europa = 0.149 (p = 0.050), n = 60
+['eu', 'ss', 'iv_otro', 'celdas'] → coef Europa = 0.165 (p = 0.076), n = 60
+['eu', 'ss', 'iv_otro', 'celdas', 'post2007', 'baja', 'se'] → coef Europa = 0.215 (p = 0.015), n = 60
